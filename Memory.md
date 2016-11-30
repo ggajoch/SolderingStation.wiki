@@ -1,9 +1,11 @@
+Main memory:
+
 	struct{
 		memoryType
 		backlight
 		contrast
 		nbOfTips
-		tipParams[...]{
+		tipParams[...] struct{
 			name[16]
 			p
 			i
@@ -11,4 +13,10 @@
 			offset
 			gain
 			}
+	}
+
+Work Memory:
+	struct{
+		temperature
+		selectedTip
 	}
