@@ -1,14 +1,14 @@
-struct{
-	memoryType
-	backlight
-	contrast
-	nbOfTips
-	tipParams[...]{
-		name[16]
-		p
-		i
-		d
-		offset
-		gain
-		}
-}
+`struct{`
+	`memoryType`
+	`backlight`
+	`contrast`
+	`nbOfTips`
+	`tipParams[...]{`
+		`name[16]`
+		`p`
+		`i`
+		`d`
+		`offset`
+		`gain`
+		`}`
+`}`
