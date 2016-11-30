@@ -16,6 +16,7 @@ Main memory:
 	}
 
 Work Memory:
+
 	struct{
 		temperature
 		selectedTip
