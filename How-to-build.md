@@ -19,3 +19,6 @@ To build:
 * cd build
 * cmake -G "Eclipse CDT4 - MinGW Makefiles" ..\Firmware\
 * make -j4 (or different numer depends on cores available)
+
+
+Created Eclipse project can be than imported in eclipse, build and run.
