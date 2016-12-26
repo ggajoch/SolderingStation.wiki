@@ -9,9 +9,9 @@ Recommended tools:
 
 (external, just add to path)
 
-* arm-none-eabi-gdb
-* MinGW-w64
-
+* arm-none-eabi-g++
+* MinGW-w64 [https://sourceforge.net/projects/mingw-w64/](https://sourceforge.net/projects/mingw-w64/)
+* clang [http://releases.llvm.org/download.html](http://releases.llvm.org/download.html)
 
 To build:
 
