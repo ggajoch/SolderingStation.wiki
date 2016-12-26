@@ -9,6 +9,7 @@ Recommended tools:
 (external, just add to path)
 
 * arm-none-eabi-gdb
+* MinGW-w64
 
 
 To build:
