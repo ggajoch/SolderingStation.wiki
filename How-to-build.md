@@ -5,6 +5,7 @@ Recommended tools:
 (using choco install):
 
 * cmake (add manually to $PATH later)
+* make
 
 (external, just add to path)
 
