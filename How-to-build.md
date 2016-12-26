@@ -1,5 +1,6 @@
 Recommended tools:
 * powershell
+  * should be present in Windows 7 and above
 * choco
   * run powershell as admin
   * Set-ExecutionPolicy -ExecutionPolicy RemoteSigned
