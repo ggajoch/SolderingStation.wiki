@@ -1,9 +1,9 @@
 Recommended tools:
 * powershell
 * choco
-..* run powershell as admin
-..* Set-ExecutionPolicy -ExecutionPolicy RemoteSigned
-..* https://chocolatey.org/install
+  * run powershell as admin
+  * Set-ExecutionPolicy -ExecutionPolicy RemoteSigned
+  * https://chocolatey.org/install
 
 (using choco install):
 
