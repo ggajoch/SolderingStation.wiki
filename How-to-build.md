@@ -29,5 +29,12 @@ To build:
 * cmake -G "Eclipse CDT4 - MinGW Makefiles" ..\Firmware\
 * make -j4 (or different numer depends on cores available)
 
+If getting any errors:
+* check PATH
+* check version of tools
+* close and reopen powershell
+* rm build 
+* Repeat "To build" steps
 
-Created Eclipse project can be than imported in eclipse, build and run.
+
+Created Eclipse project can be than imported in eclipse (Import ./SolderingStation/build), build and run.
