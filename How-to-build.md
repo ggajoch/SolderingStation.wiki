@@ -23,11 +23,18 @@ Recommended tools:
 
 To build:
 
-* cd SolderingStation
-* mkdir build
-* cd build
-* cmake -G "Eclipse CDT4 - MinGW Makefiles" ..\Firmware\
-* make -j4 (or different numer depends on cores available)
+* cd SolderingStation\Firmware\scripts
+* compile_arm.ps1
+
+Unit tests:
+
+* cd SolderingStation\Firmware\scripts
+* unit_tests.ps1
+
+Clang-format:
+
+* cd SolderingStation\Firmware\scripts
+* format.ps1
 
 If getting any errors:
 * check PATH
