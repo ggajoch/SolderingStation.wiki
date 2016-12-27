@@ -4,7 +4,7 @@ Recommended tools:
 * choco
   * run powershell as admin
   * Set-ExecutionPolicy -ExecutionPolicy RemoteSigned
-  * https://chocolatey.org/install
+  * [https://chocolatey.org/install](https://chocolatey.org/install)
 
 (using choco install):
 
@@ -17,7 +17,7 @@ Recommended tools:
 
 (external, just add to path)
 
-* arm-none-eabi-g++
+* arm-none-eabi-g++ 5.4+ [https://launchpad.net/gcc-arm-embedded/+download](https://launchpad.net/gcc-arm-embedded/+download)
 * MinGW-w64 [https://sourceforge.net/projects/mingw-w64/](https://sourceforge.net/projects/mingw-w64/)
 * clang [http://releases.llvm.org/download.html](http://releases.llvm.org/download.html)
 
