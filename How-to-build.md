@@ -12,6 +12,8 @@ Recommended tools:
   * choco install cmake (still in powershell running as admin)
 * make
   * choco install make
+* git
+  * choco install git
 
 (external, just add to path)
 
