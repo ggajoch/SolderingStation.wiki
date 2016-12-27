@@ -9,7 +9,9 @@ Recommended tools:
 (using choco install):
 
 * cmake (add manually to $PATH later)
+  * choco install cmake (still in powershell running as admin)
 * make
+  * choco install make
 
 (external, just add to path)
 
