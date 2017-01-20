@@ -1,3 +1,5 @@
+## Higher level structures
+
 	struct Settings {
 		struct pidParams {
 			float Kp
@@ -16,18 +18,22 @@
 		uint16 targetTemperature
 	}
 
+## Memory layout
+SettingsLayout - 32 bytes
+	struct SettingsLayout {
+		uint16 memoryVersion (0x00)
+		Settings settings
+		uint8 CRC8 (calculated over memoryVersion and settings)
+		uint8 padding
+	}
 
-In physical eeprom (from low address/beggining of memory):
+WorkingSpaceLayout - 4 bytes
+	struct WorkingSpaceLayout {
+		uint8 emptyIndicator (0x00 - used, 0xFF - empty)
+		WorkingSpace workingSpace
+		uint8 CRC8 (calculated over emptyIndicator and workingSpace)
+	}
 
-* Non-volatile |N * 8 bytes|:
-    * Memory Version |2 bytes|
-    * Data form struct |28 bytes|
-    * CRC8 (calculated over version + data form struct) |1 byte|
-    * Padding to 8 bytes |1 byte|
-* Volatile (work) memory - using wear leaving:
-    * Empty Indicator |1 byte| (0xFF - empty, 0x00 - used)
-    * Temperature |2 bytes| (encoded 1 LSB = 1 centigrade)
-    * CRC8 (calculated over indicator + temperature) |1 byte|
 
 ## Memory Scan:
 
