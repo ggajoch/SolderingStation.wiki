@@ -29,12 +29,12 @@ In physical eeprom (from low address/beggining of memory):
     * Temperature |2 bytes| (encoded 1 LSB = 1 centigrade)
     * CRC8 (calculated over indicator + temperature) |1 byte|
 
-Volatile Memory Scan:
+## Memory Scan:
 
 1. Find **last used** memory cell
 2. Check CRC, in case of fail mark this cell as **empty** and start over
 3. Discard (mark as **empty**) all other memory cells
-4. Read all memory and check for consistency, in case of fail stop execution and inform user about **memory fail**
+4. Read all memory and check for consistency, in case of fail stop execution and inform user "memory fail"
 
 
 ## Start-up
@@ -51,7 +51,7 @@ Volatile Memory Scan:
 
 ## Write work memory
 1. Mark actual cell as **empty**
-2. Check for correct write
+2. Check for correct write, if not reboot
 3. Increment memory pointer
 4. Write new cell
 
