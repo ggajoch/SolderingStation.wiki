@@ -1,5 +1,7 @@
 ## Higher level structures
 
+Settings - 28 bytes
+
 	struct Settings {
 		struct pidParams {
 			float Kp
@@ -13,6 +15,8 @@
 		float contrast
 		float backlight
 	}
+
+WorkingSpace - 2 bytes
 
 	struct WorkingSpace {
 		uint16 targetTemperature
