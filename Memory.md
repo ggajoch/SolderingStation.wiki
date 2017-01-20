@@ -33,5 +33,5 @@ Volatile Memory Scan:
 
 1. Find **last used** memory cell
 2. Check CRC, in case of fail mark this cell as **empty** and start over
-3. Discard all other memory cells
+3. Discard (mark as **empty**) all other memory cells
 4. Read all memory and check for consistency, in case of fail stop execution and inform user about **memory fail**
