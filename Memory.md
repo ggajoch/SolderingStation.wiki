@@ -33,6 +33,7 @@ In physical eeprom:
     * CRC8 |1 byte|
 
 Volatile Memory Scan:
+
 1. Start form the end of the memory
 2. Search first record with Empty Indicator equal 0x00
 3. If found check crc (ok - 4, error - 5)
