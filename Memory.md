@@ -19,7 +19,9 @@
 	}
 
 ## Memory layout
+
 SettingsLayout - 32 bytes
+
 	struct SettingsLayout {
 		uint16 memoryVersion (0x00)
 		Settings settings
@@ -28,6 +30,7 @@ SettingsLayout - 32 bytes
 	}
 
 WorkingSpaceLayout - 4 bytes
+
 	struct WorkingSpaceLayout {
 		uint8 emptyIndicator (0x00 - used, 0xFF - empty)
 		WorkingSpace workingSpace
