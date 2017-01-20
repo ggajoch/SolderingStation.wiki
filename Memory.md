@@ -35,3 +35,23 @@ Volatile Memory Scan:
 2. Check CRC, in case of fail mark this cell as **empty** and start over
 3. Discard (mark as **empty**) all other memory cells
 4. Read all memory and check for consistency, in case of fail stop execution and inform user about **memory fail**
+
+
+## Start-up
+
+1. Invoke memory scan, check for memory consistency
+2. If no settings are available, popup info "Connect to PC"
+3. Read last cell into RAM memory, if no available write temperature '0' and repeat.
+
+
+## Write settings memory
+
+1. Only during PC connection, by PC command
+2. Heating disabled during process
+
+## Write work memory
+1. Mark actual cell as **empty**
+2. Check for correct write
+3. Increment memory pointer
+4. Write new cell
+
