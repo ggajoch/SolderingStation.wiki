@@ -30,7 +30,7 @@ SettingsLayout - 32 bytes
 		uint16 memoryVersion (0x00)
 		Settings settings
 		uint8 CRC8 (calculated over memoryVersion and settings)
-		uint8 padding
+		uint8 padding[1]
 	}
 
 WorkingSpaceLayout - 4 bytes
