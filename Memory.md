@@ -38,4 +38,4 @@ Volatile Memory Scan:
 3. If found check crc (ok - 4, error - 5)
 4. If crc correct save data and index for return and go to 6.
 5. If crc not correct - set record's empty indicator to 0xFF and go to 2.
-6. Check if none of the other records is marked as not empty, if so - set record's empty indicator to 0xFF
+6. Check if none of the other than found in 4. records is marked as not empty, if so - set record's empty indicator to 0xFF
